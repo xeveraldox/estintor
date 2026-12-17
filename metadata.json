@@ -1,0 +1,6 @@
+{
+  "name": "Controle de Extintores Prediais",
+  "description": "Sistema de controle predial de extintores por andar, tipo de agente extintor e inspeções anuais nos 3 níveis (Nível 1, Nível 2 e Nível 3).",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
